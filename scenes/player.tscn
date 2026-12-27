@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://j06ltcu4ro2n"]
+
+[ext_resource type="Script" uid="uid://d1k6shcjoeolg" path="res://scenes/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://c4p536erwg0av" path="res://assets/jollyseal1.webp" id="2_g2els"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uxc53"]
+size = Vector2(100.75, 52)
+
+[node name="Player" type="CharacterBody2D" unique_id=1971533199]
+motion_mode = 1
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=950276060]
+position = Vector2(2, 0)
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("2_g2els")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1892133216]
+position = Vector2(1, -4)
+shape = SubResource("RectangleShape2D_uxc53")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=513572436]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
